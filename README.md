@@ -1,3 +1,5 @@
+
+
 # Todoist MCP Server Extended
 
 [![smithery badge](https://smithery.ai/badge/@Chrusic/todoist-mcp-server-extended)](https://smithery.ai/server/@Chrusic/todoist-mcp-server-extended)
@@ -17,7 +19,7 @@ An MCP (Model Context Protocol) server implementation that integrates Claude - o
 * **Rich Task Details**: Support for descriptions, due dates, priority levels, and project/section assignment
 * **Batch Operations**: Tools have built in batch operation support and custom parameters for efficient usage with LLM workflows
 
-For a complete list of available tools as well as their usage, see [tools.md](doc/tools.md).
+For a complete list of available tools as well as their usage, see [tools.md](doc/TOOLS.md).
 
 ## Quick Installation Guide
 
